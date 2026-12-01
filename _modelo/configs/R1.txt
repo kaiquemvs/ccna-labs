@@ -1,0 +1,2 @@
+! Cole aqui a saída do "show running-config" do R1.
+! Crie um arquivo .txt por equipamento (SW1.txt, R2.txt...).
